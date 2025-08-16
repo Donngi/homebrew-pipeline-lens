@@ -8,11 +8,11 @@ class PipelineLens < Formula
   sha256 "26b49fb3e640291156336907937db7850ea614ff302e316c399be2b780c3e9f0"
   license "MIT"
 
-  depends_on "python@3.9"
+  depends_on "python@3.13"
 
   resource "boto3" do
-    url "https://files.pythonhosted.org/packages/10/ee/8073f37bdb66d073c7910030ae7f57035775669ff7336c5bfb7313a9c4c7/boto3-1.19.5.tar.gz"
-    sha256 "eb374e3e5431af55c816757c671f711237325e31177d5ac9441c83a11acbeda9"
+    url "https://files.pythonhosted.org/packages/1c/92/3ffa75ed0594ef289dde3dde9e1d62a496515313f11caee499a5dfd2241d/boto3-1.40.11.tar.gz"
+    sha256 "0c03da130467d51c6b940d19be295c56314e14ce0f0464cc86145e98d3c9e983"
   end
 
   resource "boto3-stubs" do
@@ -21,8 +21,8 @@ class PipelineLens < Formula
   end
 
   resource "botocore" do
-    url "https://files.pythonhosted.org/packages/6c/4f/ecf085dc2454a387fb2600c564d1b735d090899aaf4f955f055e5de9ce4a/botocore-1.22.5.tar.gz"
-    sha256 "ad6a13d820c6b66859b12f0a43a4c5d9ae4fc62c76f3dc81115e0d1f77c2c3fb"
+    url "https://files.pythonhosted.org/packages/22/de/17d672eac6725da49bd5832e3bd2f74c4d212311cd393fd56b59f51a4e86/botocore-1.34.162.tar.gz"
+    sha256 "adc23be4fb99ad31961236342b7cbf3c0bfc62532cd02852196032e8c0d682f3"
   end
 
   resource "botocore-stubs" do
@@ -56,8 +56,8 @@ class PipelineLens < Formula
   end
 
   resource "six" do
-    url "https://files.pythonhosted.org/packages/71/39/171f1c67cd00715f190ba0b100d606d440a28c93c7714febeca8b79af85e/six-1.16.0.tar.gz"
-    sha256 "1e61c37477a1626458e36f7b1d82aa5c9b094fa4802892072e49de9c60c4c926"
+    url "https://files.pythonhosted.org/packages/94/e7/b2c673351809dca68a0e064b6af791aa332cf192da575fd474ed7d6f16a2/six-1.17.0.tar.gz"
+    sha256 "ff70335d468e7eb6ec65b95b99d3a2836546063f63acc5171de367e834932a81"
   end
 
   resource "typing-extensions" do
